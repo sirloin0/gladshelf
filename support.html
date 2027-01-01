@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gladshelf: help</title>
+<link rel="icon" href="img/icon-96.png">
+<style>
+  @font-face { font-family: "Atkinson Next"; src: url("atkinson.woff") format("woff"); font-weight: 200 800; font-display: swap; }
+  @font-face { font-family: "Fraunces"; src: url("fraunces.woff") format("woff"); font-weight: 300 600; font-display: swap; }
+  body { font: 400 1.1875rem/1.55 "Atkinson Next", "Atkinson Hyperlegible", Verdana, system-ui, sans-serif; color: #131A1B; background: #F0F0EA; margin: 0; }
+  main { max-width: 42rem; margin: 0 auto; padding: 2rem 1.25rem 4rem; }
+  h1 { font-family: "Fraunces", "Iowan Old Style", Palatino, Georgia, serif; font-size: 2.8rem; font-weight: 380; letter-spacing: -0.02em; line-height: 1.05; margin: 1.5rem 0 1rem; }
+  h2 { font-size: 1.4rem; font-weight: 800; letter-spacing: -0.012em; margin: 2.2rem 0 .3rem; }
+  a { color: inherit; text-decoration-thickness: 2px; text-underline-offset: 3px; }
+  a:hover { text-decoration-color: #6E472A; }
+  .home { font-weight: 800; text-decoration: none; display: inline-flex; align-items: center; gap: .6rem; }
+  .home img { width: 2rem; height: 2rem; border-radius: 22%; }
+</style>
+</head>
+<body>
+<main>
+<p><a class="home" href="./"><img src="img/icon-96.png" alt="" width="96" height="96">Gladshelf</a></p>
+<h1>Gladshelf: help</h1>
+<p>Gladshelf is <a href="https://apps.apple.com/app/id6850739962">free in the App Store for iPhone and iPad</a>.</p>
+
+<h2>Setting up a frame</h2>
+<p>Install the app on the tablet, open it and choose "This tablet is the picture frame". Stand it up and plug
+it in. It shows a code and a square code and waits for its first pictures.</p>
+<!--play--><p id="tv">A television with Android TV or Google TV can be the frame as well. Install Gladshelf from
+Google Play on the television and open it; a television is never asked what it is, it is always the frame, and
+pictures are sent to it from a phone like to any frame. It needs to be on your home network.</p><!--/play-->
+
+<p id="appletv">An Apple TV (tvOS 17 or later) can be the frame too. The app for it is still coming to the App
+Store on the Apple TV. It keeps its pictures in storage that an Apple TV may clear when room is short and the app is not open. If that
+happens the frame still knows its people and its settings, and their codes still work, but it shows no
+pictures until they are sent again. Remote updates cannot be bought on an Apple TV: an owner turns them on
+from their phone, in that frame's settings.</p>
+
+<h2 id="remote">Using the remote on a television</h2>
+<p>The remote does what a finger does on a tablet. OK (the middle button) opens the menu, the arrows move
+through it, and back closes a page. While pictures show, right brings the next one and left the one before.
+During a video, down (or play/pause) pauses it, left and right wind it five seconds back or forward, and up
+gives that video its sound. "How to use the remote" in the frame's menu
+says it all again. Where this page says "touch the screen", press OK.</p>
+
+<h2>Sending pictures</h2>
+<p>Install the app on your phone and choose "I send pictures to a frame". Point the camera at the square code
+on the frame, or type the code; the code works from anywhere. Then choose pictures. To send them the phone
+and the frame need to be on the same Wi-Fi, or the frame needs remote updates.</p>
+
+<p>The phone's picture chooser on Android takes at most 100 at a time. When it comes back full the app says
+so and offers "Choose from files", where there is no limit. If the very same picture arrives twice, the frame
+takes the later copy off by itself; videos are left alone.</p>
+
+<h2>Sending videos</h2>
+<p>"Add pictures or videos" takes videos too, up to a minute each (of a longer one, the first minute is sent).
+The phone makes the video smaller first, which takes about as long as the video runs; keep the app open
+meanwhile. On the frame a video plays once without sound. While it plays, the button "Sound on" in the corner
+of the frame's screen gives that one video its sound. To leave videos out, turn off "Show videos" in the
+frame's settings. A frame on an older version of the app shows a still picture from the video instead.</p>
+<h2>A title or a note with a picture</h2>
+<p>In your app, touch a picture you sent and choose "Title or note". Write a few words (the frame shows the first 90 characters), or empty the
+box to take the words away. A frame owner can change the words on any picture: on a phone, touch the
+picture; on the frame, touch the screen, then Pictures, touch the picture and choose "Title or note". The
+frame shows the words when "Show captions" is on in its settings.</p>
+<h2>Going back to a picture</h2>
+<p>Swipe the frame's screen to the right for the picture before, and to the left for the next one. A touch
+without swiping opens the menu. On a television, press left on the remote for the picture before and right
+for the next one.</p>
+<h2 id="save">Saving a picture from the frame to your phone</h2>
+<p>Open a picture in your app and choose "Save to phone". A frame owner can save any picture on the frame, a
+member the ones they sent. It goes into the phone's pictures, in "Gladshelf" (on Android, what you saved with an older version stays in the folder it was saved to). You get the full-size picture
+if the frame has it (pictures sent with version 1.0.4 or later, while the frame had more than 1 GB free);
+otherwise the picture as the frame shows it. On the frame's Wi-Fi it is saved at once. From somewhere else the
+frame needs remote updates and it takes up to five minutes: leave the picture open meanwhile.</p>
+<h2 id="removed">A picture was taken off by mistake</h2>
+<p>Whatever is taken off a frame stays on it for 30 days. On the frame, touch the screen, choose "Recently
+removed" at the foot of the menu, touch the pictures you want back and choose "Put back". This is on the frame
+only, not in the phone app. After 30 days a removed picture is deleted, or sooner if the frame runs short of
+room. A picture put back does not show again in the app of the person who sent it.</p>
+<h2 id="list">The frame says it cannot read its list of pictures</h2>
+<p>Nothing has been removed. The frame has stopped rather than guess which pictures to show. "Put them back"
+(it asks first) shows the pictures that are on the tablet again; everyone who sends pictures then needs a new
+code, from People in the menu. If the frame instead says that some pictures are still on the tablet but not
+on its list, "Put them back" shows them again and "Leave them out" keeps them for 30 days under "Recently
+removed".</p>
+<h2>How the pictures are shown</h2>
+<p>In the frame's settings (on the frame, or on an owner's phone): how long each one stays, the order, how
+one gives way to the next, whether it moves slowly while it shows, what is drawn around it (a white mount, a
+wooden or black frame, an instant-photo card), and whether one, two or three are on the screen at once. For the words and the clock: the lettering, the
+size, and the time zone the clock keeps (the tablet's or television's own unless you choose another).</p>
+<h2>Sending from somewhere else</h2>
+<p>That is "remote updates", a subscription bought in the app: by the month or by the year, at the price the
+app shows before you buy. An owner turns it on in the frame's settings, on the frame or on their phone ("Turn
+on remote updates"). One subscription covers up to ten of a family's frames, and everyone let onto those
+frames can then send from anywhere without a subscription of their own. Without it, nothing changes: pictures
+go across whenever a phone is on the frame's Wi-Fi, and that needs no subscription, ever.</p>
+
+<h2 id="subscription">Your subscription</h2>
+<p>It renews by itself until you cancel it. To cancel or change it, open the frame's settings, choose
+"Subscription", then "Manage subscription"; or open the subscriptions of your store account (on an iPhone:
+Settings, your name, Subscriptions<!--play-->; on Android: Google Play, your picture, Payments and
+subscriptions<!--/play--><!--amazon-->; on a Fire tablet: the Appstore, your account, Subscriptions<!--/amazon-->). If you bought
+it on another of your devices, or the app was installed again, choose "Restore purchases" on the same page. To
+put a second frame on the same subscription, turn on remote updates on that frame from a device signed in to
+the store account that bought it. If a subscription ends, pictures stop arriving from elsewhere; what is on
+the frame stays, and sending on its Wi-Fi works as before. Refunds are asked of the store: Apple at
+reportaproblem.apple.com<!--play-->, Google Play in your order history<!--/play--><!--amazon-->, Amazon through its customer service<!--/amazon-->. The
+<a href="terms.html">terms of use</a> say the rest.</p>
+
+<h2 id="delete">Removing a frame's data from the relay</h2>
+<p>Only a frame with remote updates has anything there, and none of it can be read by anyone but the frame
+and its owners. To remove all of it at once, open the frame's settings (on the frame, or on an owner's phone)
+and choose "Turn off remote updates"; or, on the tablet, "Stop being a frame" (on a television: "Start over as a new frame"), which also
+removes the pictures from it. If the tablet is lost or broken, an owner opens the frame's settings on their phone and
+chooses "Delete this frame from the remote updates service". If no owner's phone is left, write to the address
+at the foot of this page with the frame's number, which the frame's settings show. Left alone, it is removed
+by itself 180 days after the frame was last let in. Cancelling the subscription is separate: see above.</p>
+
+<h2>Letting someone else send pictures</h2>
+<p>On the frame, touch the screen, then People, then "Add a person". Give them the code it shows.
+A <strong>member</strong> can send pictures and videos, change the words on what they sent and take it back.
+A <strong>frame owner</strong> can also take any picture off, change
+the settings and manage the people, from their phone. The first code a new frame shows makes its first owner.</p>
+
+<h2>The phone does not find the frame</h2>
+<ul>
+  <li>Check both are on the same Wi-Fi network, and that the phone is not on a guest network.</li>
+  <li>On an iPhone, allow "Local Network" for Gladshelf in Settings.</li>
+  <li>Type the address the frame shows under its code when the app asks for one.</li>
+  <li>Some routers keep devices on different bands apart. Putting both on the same band helps.</li>
+</ul>
+
+<h2>Keeping a tablet on its pictures</h2>
+<p>On an iPad, turn on Guided Access (Settings, Accessibility, Guided Access), open the frame and press the
+Home button three times (on an iPad without a Home button, the top button). Leave it plugged in.</p>
+<!--play--><p>On an Android tablet, use app pinning (also called screen pinning): in Settings, search for
+"pin", turn on "App pinning" (on some tablets "Pin windows" or "Screen pinning"), open Gladshelf, open the
+list of recent apps, touch the app's icon at the top of its card and choose "Pin". To leave, hold Back and
+Overview together, or swipe up and hold. Leave it plugged in, and in Settings, Display, set the screen never
+to sleep while charging if the tablet offers it.</p><!--/play-->
+
+<h2>A picture or a person that should not be there</h2>
+<p>An owner removes a picture on the frame (touch the screen, then Pictures) or in their app, and takes a
+person off in People; their code stops working at once. A removed picture is no longer shown; the frame keeps
+it for 30 days under "Recently removed" and then deletes it. To tell the developer as well, choose "Report" on
+the picture or on the person. It writes an email with the frame's number, the person's random ID, the reason
+and the date. No picture is attached: the developer cannot see pictures, so say in your own words what is
+wrong. On a tablet with no email, the screen shows the lines to send from any phone or computer. Reports are
+answered within 24 hours. If it is sexual content involving a child, do not send the picture to anyone, not
+to the developer either: tell the police where you live, or report it at
+<a href="https://report.cybertip.org">report.cybertip.org</a>; if a child is in danger now, call the police. What is not allowed is listed in the <a href="terms.html">terms of use</a>.</p>
+
+<h2>Someone lost their phone</h2>
+<p>On the frame or an owner's phone, open People and take that person off. Their code stops working.</p>
+
+<h2>Contact</h2>
+<p><a href="mailto:offlineready0@gmail.com">offlineready0@gmail.com</a> · <a href="privacy.html">Privacy policy</a> · <a href="terms.html">Terms of use</a></p>
+</main>
+</body>
+</html>

@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Deleting your data: Gladshelf: Photo Frame</title>
+<link rel="icon" href="img/icon-96.png">
+<style>
+  @font-face { font-family: "Atkinson Next"; src: url("atkinson.woff") format("woff"); font-weight: 200 800; font-display: swap; }
+  @font-face { font-family: "Fraunces"; src: url("fraunces.woff") format("woff"); font-weight: 300 600; font-display: swap; }
+  body { font: 400 1.1875rem/1.55 "Atkinson Next", "Atkinson Hyperlegible", Verdana, system-ui, sans-serif; color: #131A1B; background: #F0F0EA; margin: 0; }
+  main { max-width: 42rem; margin: 0 auto; padding: 2rem 1.25rem 4rem; }
+  h1 { font-family: "Fraunces", "Iowan Old Style", Palatino, Georgia, serif; font-size: 2.8rem; font-weight: 380; letter-spacing: -0.02em; line-height: 1.05; margin: 1.5rem 0 1rem; }
+  h2 { font-size: 1.4rem; font-weight: 800; letter-spacing: -0.012em; margin: 2.2rem 0 .3rem; }
+  a { color: inherit; text-decoration-thickness: 2px; text-underline-offset: 3px; }
+  a:hover { text-decoration-color: #6E472A; }
+  .home { font-weight: 800; text-decoration: none; display: inline-flex; align-items: center; gap: .6rem; }
+  .home img { width: 2rem; height: 2rem; border-radius: 22%; }
+</style>
+</head>
+<body>
+<main>
+<p><a class="home" href="./"><img src="img/icon-96.png" alt="" width="96" height="96">Gladshelf</a></p>
+<h1>Deleting your data</h1>
+<p class="date">Gladshelf: Photo Frame. In force from 2026-12-31.</p>
+
+<p>The app has no accounts, so there is no account to delete. What exists is on your own devices and, only if
+a frame has remote updates turned on, at the relay service. This page says how to delete each.</p>
+
+<h2>What the relay service holds for a frame</h2>
+<p>Only for a frame with remote updates on: the frame's locked list of pictures, settings and people, a
+locked small copy of each picture, pictures on their way to the frame, random numbers for the frame and its
+people, and the record of the subscription. The developer cannot open the locked parts. A full-size picture
+that an owner somewhere else asked to save waits there locked for at most a day.</p>
+<p>For a frame without remote updates: nothing, except while it shows someone a code and for a week after.
+For that time the relay holds random numbers for the frame and its people and a locked card for each person,
+so that the code can be entered from anywhere. The frame has the relay delete them when the week is over.</p>
+
+<h2>Deleting it in the app</h2>
+<ul>
+  <li><strong>On the frame, or on an owner's phone:</strong> open the frame's Settings and choose "Turn off
+  remote updates". The frame tells the relay to delete everything it holds for that frame, within a few
+  minutes if the tablet is on and online.</li>
+  <li><strong>If the tablet is lost or broken:</strong> on an owner's phone, open the frame, Settings, and
+  choose "Delete this frame from the remote updates service". It is deleted at once.</li>
+  <li><strong>To stop using a tablet as a frame:</strong> on the tablet, touch the screen and choose "Stop being
+  a frame" at the foot of the menu (on a television: "Start over as a new frame"). This deletes the
+  pictures, also those taken off in the last 30 days, the people and the keys on the tablet, and tells the
+  relay to delete its part if the tablet is online at that moment.</li>
+  <li><strong>On an Apple TV that is the frame:</strong> "Start over as a new frame" deletes the same, also
+  what the app kept in the Apple TV's keychain (the frame's keys and a copy of its list). Removing the app
+  from the Apple TV removes the pictures; what is in the keychain stays, where no other app can read it, and
+  is erased when the app is next installed.</li>
+  <li><strong>On a phone:</strong> removing the app removes its copies of what you sent and its keys.</li>
+</ul>
+
+<h2>A picture taken off a frame</h2>
+<p>Taking a picture off (touch it, then "Remove from the frame"; or on the frame: Pictures, the picture,
+"Remove") takes it off the frame's screen and out of the app of the person who sent it, and removes its small
+copy from the relay. It is not deleted from the frame at once: the frame keeps it for 30 days, so that
+someone at the frame can put it back with "Recently removed" in the frame's menu. After 30 days the frame
+deletes it for good, or sooner if the frame runs short of room.</p>
+<p>The app has no button that deletes one such picture before the 30 days are over. To delete them sooner,
+choose "Stop being a frame" on the tablet, which deletes everything on the frame, or remove the app from the
+tablet or television. The developer cannot delete them for you: they exist only on the frame.</p>
+
+<h2>Asking by email</h2>
+<p>If no owner's phone and no working tablet is left, write to
+<a href="mailto:offlineready0@gmail.com">offlineready0@gmail.com</a> and give the frame's number, which the frame's Settings show
+("This frame's number at the remote updates service"). The relay cannot read a frame's name, so the number is
+how its record is found. The developer will ask you something to make sure the request comes from the
+frame's family, and deletes within 30 days.</p>
+
+<h2>What is deleted</h2>
+<p>Everything the relay holds for the frame: its list, settings and people, the small copies, pictures on
+their way, and the random numbers of the frame and its people.</p>
+
+<h2>What is kept, and for how long</h2>
+<ul>
+  <li><strong>The record of a subscription</strong> (the store's number for it<!--play-->, or for Google Play
+  the purchase token<!--/play--><!--amazon-->, or for the Amazon Appstore the receipt number and the number Amazon gives your account for this app<!--/amazon-->, the plan, its dates): while the subscription runs and for 90 days after it
+  has ended, so that a frame turned on again is recognised and refunds can be followed. Then it is removed.
+  Cancelling the subscription is done with the store.</li>
+  <li><strong>A block</strong>, if a frame or a sender was blocked for breaking the terms: the random number,
+  the day and the reason, until the block is lifted.</li>
+  <li><strong>Emails you sent the developer</strong> (a report, a request): as long as the matter needs.</li>
+  <li><strong>Without any request:</strong> a frame that has not been let in for 180 days is deleted by
+  itself; a picture no frame fetched is deleted after 30 days.</li>
+</ul>
+<p>The store you bought from keeps its own record of your purchase under its own policy.</p>
+
+<p><a href="privacy.html">Privacy policy</a> · <a href="terms.html">Terms of use</a> · <a href="support.html">Help</a></p>
+</main>
+</body>
+</html>

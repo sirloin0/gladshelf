@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gladshelf: privacy policy</title>
+<link rel="icon" href="img/icon-96.png">
+<style>
+  @font-face { font-family: "Atkinson Next"; src: url("atkinson.woff") format("woff"); font-weight: 200 800; font-display: swap; }
+  @font-face { font-family: "Fraunces"; src: url("fraunces.woff") format("woff"); font-weight: 300 600; font-display: swap; }
+  body { font: 400 1.1875rem/1.55 "Atkinson Next", "Atkinson Hyperlegible", Verdana, system-ui, sans-serif; color: #131A1B; background: #F0F0EA; margin: 0; }
+  main { max-width: 42rem; margin: 0 auto; padding: 2rem 1.25rem 4rem; }
+  h1 { font-family: "Fraunces", "Iowan Old Style", Palatino, Georgia, serif; font-size: 2.8rem; font-weight: 380; letter-spacing: -0.02em; line-height: 1.05; margin: 1.5rem 0 1rem; }
+  h2 { font-size: 1.4rem; font-weight: 800; letter-spacing: -0.012em; margin: 2.2rem 0 .3rem; }
+  a { color: inherit; text-decoration-thickness: 2px; text-underline-offset: 3px; }
+  a:hover { text-decoration-color: #6E472A; }
+  .home { font-weight: 800; text-decoration: none; display: inline-flex; align-items: center; gap: .6rem; }
+  .home img { width: 2rem; height: 2rem; border-radius: 22%; }
+</style>
+</head>
+<body>
+<main>
+<p><a class="home" href="./"><img src="img/icon-96.png" alt="" width="96" height="96">Gladshelf</a></p>
+<h1>Gladshelf: privacy policy</h1>
+<p class="date">In force from 2026-12-31. The developer is Nicholas Durkee. The app is called "Gladshelf"; in the stores it is listed as
+"Gladshelf: Photo Frame"<!--play--> (App Store, Google Play<!--amazon-->, Amazon Appstore<!--/amazon-->)<!--/play-->.
+This policy covers the app for iPhone, iPad and Apple TV
+(bundle ID com.familyhome.frame) and for Android (package com.familyhome.frame), also where a television with Android TV or Google TV is the
+frame. On a television, an Apple TV included, the app is only ever the frame.</p>
+
+<p class="short"><strong>The short version:</strong> your pictures and videos go from your phone to your
+frame, and nobody else can open them. There are no accounts, no ads and no analytics. The developer cannot
+see your pictures, your captions, your names or your settings, on your Wi-Fi or through the optional
+remote-updates service. The only other companies involved are the store you buy from, when you buy, and
+Cloudflare, which runs the relay for remote updates.</p>
+
+<h2>What the app does with your pictures and videos</h2>
+<p>A phone with the app sends pictures to a tablet or a television that runs the app as a picture frame. Before a picture
+leaves the phone the app makes a new copy of it without the details a camera writes into the file (where it
+was taken, the phone's model). Of those details only the date and time the picture was taken is kept. The
+picture, its caption and that date are then locked with a key that is made from your own code for that frame,
+so that the frame can open them and nothing in between can.</p>
+<p>With that copy the phone also sends the picture in its full size, so that an owner of the frame can save
+it later. It is cleaned in the same way first: the place and the phone's model are taken out, and only the
+date and which way up the picture is are kept. It is locked like the copy, and the frame keeps it only while
+it has room.</p>
+<p>A video is treated the same way. The app makes a new, smaller copy of it (at most its first minute)
+without what the camera wrote into the file about the recording, such as the place and the phone's model, and
+sends that copy, with a still picture from it, locked in the same way. Its sound is part of the video; the app
+itself never uses the microphone.</p>
+
+<h2>On the same Wi-Fi</h2>
+<p>When the phone and the frame are on the same Wi-Fi, pictures go straight from one to the other. Nothing
+goes to the developer or to any service, and no account is needed.</p>
+
+<h2>Using a code from somewhere else</h2>
+<p>So that a code can be entered on a phone that is not on the frame's Wi-Fi, a frame that is showing someone
+a code tells the relay service (described next) the random numbers of the people let onto it, with a locked
+card for each that tells their phone which frame the code belongs to. No picture, caption, name or setting
+goes with it, and the relay cannot open the cards. The frame does this while it shows a code and for a week
+after, and then has the relay delete it. Sending pictures from somewhere else still needs remote updates.</p>
+
+<h2>Remote updates (optional)</h2>
+<p>If a frame's owner turns on remote updates, pictures and videos can also reach the frame from somewhere
+else. They then pass through a relay service the developer runs on Cloudflare (Cloudflare, Inc., United
+States). What the relay holds:</p>
+<ul>
+  <li><strong>Locked pictures and videos waiting for the frame,</strong> small locked previews of the frame's
+  pictures, and the frame's locked list, settings and people. When an owner who is somewhere else saves a
+  picture in its full size, the frame hands the relay that one locked picture; it is deleted when the owner's
+  phone has fetched it, or after a day. All of these are locked on the phone or the frame. The
+  relay and the developer do not have the keys and cannot open them.</li>
+    <li><strong>A random number for the frame and one for each person let onto it,</strong> with a checking key
+  and the person's role (owner or member). They are made from the frame's own random key and from each
+  person's code. They are not names, email addresses or phone numbers, and the relay cannot turn them back
+  into the codes.</li>
+    <li><strong>Sizes and times:</strong> how much is stored for the frame, how many pictures are waiting, when
+  it was registered, when it last asked (to within a few minutes), and until when remote updates are paid. The
+  phones of the people on the frame are told how long ago it last asked, so that they can show whether the
+  frame is on.</li>
+  <li><strong>A locked report from the frame about itself</strong> (the app's version, battery, free space,
+  the size of its screen), which its owners' phones show them, and for each person a locked card that tells
+  their phone which frame the code belongs to. The relay cannot open these either.</li>
+  <li><strong>A record of the subscription</strong> (described next).</li>
+</ul>
+
+<h2>Buying remote updates</h2>
+<p>Remote updates are a subscription bought in the app from the store on your device: Apple's App Store on
+an iPhone or iPad<!--play-->, Google Play on an Android device<!--/play--><!--amazon-->, the Amazon Appstore on a Fire tablet<!--/amazon-->. The purchase is made with the
+store, not with the developer: the developer never sees your name, your store account, your address or how
+you paid.</p>
+<p>Nothing is sold in the app on an Apple TV. Remote updates for a frame that is an Apple TV are turned on,
+and bought, on an owner's phone.</p>
+<p>To know that a frame's subscription is good, the app hands the frame a proof of the purchase (the store's
+number for the subscription and a random number the app made when you bought it), and the frame shows it to
+the relay. The relay asks the store whether that subscription is running, and asks again about once a day
+and when it is due to renew. It keeps the store's number for the subscription<!--play--> (for Google Play,
+the purchase token Google gives the app)<!--/play--><!--amazon--> (for the Amazon Appstore, the two numbers described below)<!--/amazon-->, a scrambled form of the random number that cannot be
+turned back, which plan it is, until when it runs and when the store was last asked, beside the random
+numbers of the frames it covers. It cannot tell from these who you are, and it uses them only to let those
+frames in.</p>
+<!--play--><p>For a subscription bought on Google Play, the proof is the purchase token Google gives the
+app and a random number the app made at the purchase. The relay keeps the purchase token, because Google can
+only be asked about a subscription by it, and asks Google (the Google Play Developer API) whether the
+subscription is running. The token is kept while the subscription runs and for 90 days after it has ended,
+then removed with the rest of the record.</p><!--/play-->
+<!--play--><p>On Android the purchase screen is Google's own (Google Play Billing). Like every app that sells
+through Google Play, that part of the app talks to Google and reports its own use to Google, under Google's
+privacy policy. It is in the app only for the purchase.</p><!--/play-->
+<!--amazon--><p>For a subscription bought on the Amazon Appstore, the proof is the receipt number Amazon gives the
+app and the number Amazon gives your Amazon account for this app alone. That number is not your name, your
+email address or your Amazon account, and it means nothing in any other app. Amazon lets an app add no random
+number of its own to a purchase, and answers for a receipt only when asked with that number. So the relay keeps
+both, and asks Amazon (its Receipt Verification Service) whether the subscription is running. They are kept
+while the subscription runs and for 90 days after it has ended, then removed with the rest of the record.</p><!--/amazon-->
+<!--amazon--><p>In the app from the Amazon Appstore the purchase screen is Amazon's own (the Amazon Appstore SDK).
+Like every app that sells through the Amazon Appstore, that part of the app talks to Amazon and reports its own
+use to Amazon, under Amazon's privacy notice. It is in the app only for the purchase.</p><!--/amazon-->
+<p>When a subscription ends, or is refunded, the relay stops carrying pictures for its frames. Sending on the
+frame's own Wi-Fi goes on working as before, and everything already on the frame stays there.</p>
+
+<h2>Reports and blocks</h2>
+<p>"Report" in the app writes an email from your own email to the developer. It carries the frame's number,
+the reported person's random ID, the reason you chose, the date and whatever you add; no picture. The
+developer keeps such emails as long as the matter needs. If a frame or a sender is blocked for breaking the
+terms, the relay keeps that frame's or person's random number on a list of the blocked, with the day and the
+reason, until the block is lifted.</p>
+
+<h2>How long the relay keeps things</h2>
+<ul>
+  <li><strong>A picture or video on its way</strong> is removed as soon as the frame has taken it in, usually
+  within a few minutes. One that no frame fetches, or that the frame has no room for, is removed after 30
+  days.</li>
+  <li><strong>The small preview of a picture</strong> is kept for as long as the picture is on the frame, and
+  removed when the picture is taken off.</li>
+  <li><strong>Everything of a frame</strong> (its locked list, settings, people and previews, the random
+  numbers) is removed when the frame chooses "Stop being a frame", when remote updates are turned off for
+  it, or when an owner deletes it from the service (see "Removing what the relay holds"). Left alone, it is
+  removed by itself once the frame has not been let in for 180 days: so also about 180 days after its
+  subscription ended.</li>
+  <li><strong>The record of a subscription</strong> is kept while the subscription runs and for 90 days
+  after it has ended, then removed.</li>
+</ul>
+<p>The relay keeps no log of who connected, and stores no internet address. Like any website, Cloudflare's
+network sees the internet address a request comes from while it carries it.</p>
+
+<h2>What stays on your devices</h2>
+<ul>
+  <li><strong>On the frame:</strong> the pictures, captions, settings and the list of people let onto it; the
+  full-size pictures, while it has room; pictures that were taken off, for 30 days (described below); copies
+  of its own list from the last few days, so that a damaged list can be put right; and a short record of what
+  the frame did to its pictures (when it started or was updated, how many pictures it had, what was removed
+  and why). The record holds counts and reasons, no names and no captions, and never leaves the frame.</li>
+  <li><strong>On an Apple TV that is the frame:</strong> the same things, in two places. Apple gives an app
+  on an Apple TV only storage that the system may clear while the app is not running. The pictures and
+  videos, the pictures that were taken off, the copies of the list and the record are kept in that storage.
+  If the system clears it they are gone from the Apple TV, and the pictures have to be sent again. The
+  frame's keys are kept in the Apple TV's keychain, and so is a copy of its locked list (the people let onto
+  it, its settings, and which pictures it has, with their captions), as long as the list is small enough to
+  fit there. With them the frame still knows its people after such a clearing. What is in the keychain stays
+  on that Apple TV: it is not copied to iCloud or to another device.</li>
+    <li><strong>On a phone:</strong> its keys for the frames it was added to, kept in the app's private storage
+  (on an iPhone or iPad, the system keychain), and its own copies of the pictures it sent (and of a still from
+  each video), with the words it gave them, so that it can show you what you sent. A picture you save with "Save to phone"
+  goes into the phone's own pictures, in "Gladshelf"; from then on it is yours like any other photo and
+  stays when the app is removed.</li>
+</ul>
+<p>Removing the app removes them. On an iPhone, iPad or Apple TV what the app kept in the system keychain (the
+keys; on an Apple TV also the copy of the list) stays there, where no other app can read it, and is erased
+when the app is next installed. On the frame, "Stop being a
+frame" (on a television: "Start over as a new frame") removes its pictures, people and keys.</p>
+<p><strong>A picture taken off a frame is kept on that frame for 30 days.</strong> This is so whoever takes it
+off: someone at the frame, the person who sent it, an owner from their phone, or the frame itself because the
+same picture is already there. For those 30 days the picture is not shown, it is gone from the app of the
+person who sent it, and its preview is removed from the relay; but it is still on the frame, and someone at
+the frame can put it back with "Recently removed" in the frame's menu. After 30 days the frame deletes it,
+or sooner if the frame runs short of room. "Stop being a frame" deletes these pictures at once with
+everything else on the frame.</p>
+
+<h2>What the app can use on the device</h2>
+<ul>
+    <li><strong>Pictures and videos you choose.</strong> The app sees only the ones you pick<!--play--> (or, on
+  Android, share to it)<!--/play-->, not your whole library.</li>
+  <li><strong>Camera.</strong> Only to read the square code on a frame's screen. Nothing is photographed or kept.</li>
+  <li><strong>Local network.</strong> To find the frame on your Wi-Fi and send to it.</li>
+    <li><strong>Internet.</strong> Only to the relay described above (to send from away, to look for a frame
+  that is not on your Wi-Fi, and, on an owner's phone, to ask once a day whether the service has a notice) and
+  to the store, when a subscription is bought or checked. The links to this policy and to the terms open in
+  your browser.</li>
+</ul>
+<p>A television that is the frame uses only the last two, the local network and the internet. It chooses no
+pictures and uses no camera, and it opens no web pages: it shows a page's address instead.</p>
+
+<h2>What the app does not do</h2>
+<p>No advertising, no tracking, no analytics, no crash reporting to the developer, no accounts, no location,
+no contacts, no microphone. Nothing is sold. Remote updates use only Cloudflare, which runs the relay, and
+the store you bought from, to check the subscription.</p>
+
+<h2>Children</h2>
+<p>The app is not directed at children. What the optional relay service holds is described above.</p>
+
+<h2>Removing what the relay holds</h2>
+<p>A picture you sent can be taken back in the app (touch it, then "Remove from the frame"); a frame's owner
+can take any picture off. That takes it off the frame's screen and removes its preview from the relay. The
+frame itself keeps it for 30 days before deleting it, as said under "What stays on your devices".</p>
+<p>To remove everything the relay holds for a frame, turn remote updates off in the frame's settings, on the
+frame or on an owner's phone. The tablet then tells the relay to delete it, within a few minutes if it is
+switched on and online, and keeps trying if it is not. "Stop being a frame" on the tablet does the same if
+the tablet is online at that moment.</p>
+<p>If the tablet is lost or broken, an owner opens the frame's settings on their phone and chooses "Delete
+this frame from the remote updates service". The relay deletes it at once.</p>
+<p>If no owner's phone is left either, write to the address below and give the frame's number: it is shown
+in the frame's settings ("This frame's number at the remote updates service"). The relay cannot read a
+frame's name, so the number is how its record is found, and the developer will ask you something to make
+sure the request comes from the frame's family. Without a request, what is left is removed by itself after
+180 days.</p>
+<p>The same steps on a page of their own: <a href="delete.html">Deleting your data</a>.</p>
+<p>Cancelling the subscription itself is done with the store ("Manage subscription" in the app opens it).</p>
+
+<h2>Your rights, and where data is processed</h2>
+<p>The little the relay holds is described above; it holds no name or contact detail of yours, and what it
+does hold of your pictures and words it cannot read. You can see and correct what a frame holds in the app,
+on the frame or as its owner, and remove it as described above. You may also ask the developer, at the address
+below, what is held for a frame, to have it corrected or to have it removed; give the frame number so that the
+record can be found. If you believe your data is handled wrongly you may complain to the data protection
+authority of your country.</p>
+<p>The relay's storage is in Cloudflare's data centres in the United States, and requests to it are carried
+by Cloudflare's network, which has locations around the world. The stores process purchases under their own
+privacy policies.</p>
+
+<h2>Changes and contact</h2>
+<p>If this policy changes, the new one is published here with its date. Questions:
+<a href="mailto:offlineready0@gmail.com">offlineready0@gmail.com</a>. See also the <a href="terms.html">terms of use</a> and
+<a href="support.html">help</a>.</p>
+</main>
+</body>
+</html>
